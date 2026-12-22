@@ -1,0 +1,17 @@
+{
+  "name": "portfolio-audit",
+  "version": "1.0.0",
+  "description": "Аудит лендинга",
+  "main": "audit.js",
+  "scripts": {},
+  "license": "ISC",
+  "engines": {
+    "node": ">=20.18.1"
+  },
+  "dependencies": {
+    "aria-query": "^5.3.2",
+    "cheerio": "^1.2.0",
+    "postcss": "^8.5.35",
+    "wcag-contrast": "^3.0.0"
+  }
+}
